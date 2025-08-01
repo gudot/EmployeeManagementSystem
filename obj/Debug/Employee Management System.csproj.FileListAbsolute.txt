@@ -1,0 +1,33 @@
+C:\Users\T-1\Documents\Visual Studio 2015\Projects\Employee Management System\Employee Management System\bin\ApplicationInsights.config
+C:\Users\T-1\Documents\Visual Studio 2015\Projects\Employee Management System\Employee Management System\bin\roslyn\csc.exe
+C:\Users\T-1\Documents\Visual Studio 2015\Projects\Employee Management System\Employee Management System\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\T-1\Documents\Visual Studio 2015\Projects\Employee Management System\Employee Management System\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\T-1\Documents\Visual Studio 2015\Projects\Employee Management System\Employee Management System\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\T-1\Documents\Visual Studio 2015\Projects\Employee Management System\Employee Management System\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\T-1\Documents\Visual Studio 2015\Projects\Employee Management System\Employee Management System\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\T-1\Documents\Visual Studio 2015\Projects\Employee Management System\Employee Management System\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\T-1\Documents\Visual Studio 2015\Projects\Employee Management System\Employee Management System\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\T-1\Documents\Visual Studio 2015\Projects\Employee Management System\Employee Management System\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\T-1\Documents\Visual Studio 2015\Projects\Employee Management System\Employee Management System\bin\roslyn\vbc.exe
+C:\Users\T-1\Documents\Visual Studio 2015\Projects\Employee Management System\Employee Management System\bin\roslyn\VBCSCompiler.exe
+C:\Users\T-1\Documents\Visual Studio 2015\Projects\Employee Management System\Employee Management System\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\T-1\Documents\Visual Studio 2015\Projects\Employee Management System\Employee Management System\bin\Employee Management System.dll.config
+C:\Users\T-1\Documents\Visual Studio 2015\Projects\Employee Management System\Employee Management System\bin\Employee Management System.dll
+C:\Users\T-1\Documents\Visual Studio 2015\Projects\Employee Management System\Employee Management System\bin\Employee Management System.pdb
+C:\Users\T-1\Documents\Visual Studio 2015\Projects\Employee Management System\Employee Management System\bin\Microsoft.AI.Agent.Intercept.dll
+C:\Users\T-1\Documents\Visual Studio 2015\Projects\Employee Management System\Employee Management System\bin\Microsoft.AI.DependencyCollector.dll
+C:\Users\T-1\Documents\Visual Studio 2015\Projects\Employee Management System\Employee Management System\bin\Microsoft.AI.PerfCounterCollector.dll
+C:\Users\T-1\Documents\Visual Studio 2015\Projects\Employee Management System\Employee Management System\bin\Microsoft.AI.ServerTelemetryChannel.dll
+C:\Users\T-1\Documents\Visual Studio 2015\Projects\Employee Management System\Employee Management System\bin\Microsoft.AI.Web.dll
+C:\Users\T-1\Documents\Visual Studio 2015\Projects\Employee Management System\Employee Management System\bin\Microsoft.AI.WindowsServer.dll
+C:\Users\T-1\Documents\Visual Studio 2015\Projects\Employee Management System\Employee Management System\bin\Microsoft.ApplicationInsights.dll
+C:\Users\T-1\Documents\Visual Studio 2015\Projects\Employee Management System\Employee Management System\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\T-1\Documents\Visual Studio 2015\Projects\Employee Management System\Employee Management System\bin\Microsoft.AI.DependencyCollector.xml
+C:\Users\T-1\Documents\Visual Studio 2015\Projects\Employee Management System\Employee Management System\bin\Microsoft.AI.ServerTelemetryChannel.xml
+C:\Users\T-1\Documents\Visual Studio 2015\Projects\Employee Management System\Employee Management System\bin\Microsoft.AI.Web.xml
+C:\Users\T-1\Documents\Visual Studio 2015\Projects\Employee Management System\Employee Management System\bin\Microsoft.AI.WindowsServer.xml
+C:\Users\T-1\Documents\Visual Studio 2015\Projects\Employee Management System\Employee Management System\bin\Microsoft.ApplicationInsights.xml
+C:\Users\T-1\Documents\Visual Studio 2015\Projects\Employee Management System\Employee Management System\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\T-1\Documents\Visual Studio 2015\Projects\Employee Management System\Employee Management System\obj\Debug\Employee Management System.csprojResolveAssemblyReference.cache
+C:\Users\T-1\Documents\Visual Studio 2015\Projects\Employee Management System\Employee Management System\obj\Debug\Employee Management System.dll
+C:\Users\T-1\Documents\Visual Studio 2015\Projects\Employee Management System\Employee Management System\obj\Debug\Employee Management System.pdb

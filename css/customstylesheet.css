@@ -1,0 +1,24 @@
+﻿.footerlinks {
+    color: #ffffff;
+    text-decoration:none !important;
+}
+
+.footerlinks:hover{
+    color: #ffd809;
+
+}
+#footer2{
+    background: #6400C8;
+}
+#footer1 {
+    background:#8000D5;
+}
+#img1 {
+  width: 100%;      
+  height: auto; 
+  display:block; 
+}
+#GridView1{
+    font-size:12px;
+    padding:5px;
+}
